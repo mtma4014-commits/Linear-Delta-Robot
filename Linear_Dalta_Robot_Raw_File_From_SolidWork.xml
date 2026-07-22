@@ -1,0 +1,1300 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="04/17/26||16:42:38" using="Simscape Multibody Link Version 7.4" from="SolidWorks 33.1.2"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="AssemNew" uid="AssemNew" version="5493">
+<AssemblyFile name="AssemNew.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="rod-3" uid="rod-3" entityUid="rod*:*?? ?????????">
+<Transform>
+<Rotation>-0.99999907235371932 0.001362090929809958 1.3605543205326779e-16 -0.001362090929809958 -0.99999907235371932 1.0129675866416945e-16 1.3619328123814786e-16 1.0111134482665685e-16 0.99999999999999989</Rotation>
+<Translation>0.033259948121032286 -0.1861604679556291 -0.80040999999999995</Translation>
+</Transform>
+</Instance>
+<Instance name="ikea_Lantiv-1" uid="ikea_Lantiv-1" grounded="true" entityUid="ikea_Lantiv*:*?? ?????????">
+<Transform>
+<Rotation>-0.49881993082937054 -0.86670564588410393 0 -0.86670564588410393 0.49881993082937054 0 0 0 -0.99999999999999978</Rotation>
+<Translation>-0.13000584688242622 0.074822989624693678 -0.67741000000000007</Translation>
+</Transform>
+</Instance>
+<Instance name="rod-1" uid="rod-1" entityUid="rod*:*?? ?????????">
+<Transform>
+<Rotation>0.50117914152433474 0.86534355495429138 9.7199659906418322e-16 -0.86534355495429138 0.50117914152433474 1.3835457001158708e-15 7.1009793349643133e-16 -1.5345152386814383e-15 0.99999999999999978</Rotation>
+<Translation>0.14458972036999171 0.12188419397944712 -0.80040999999999984</Translation>
+</Transform>
+</Instance>
+<Instance name="middle_new-3" uid="middle_new-3" entityUid="middle_new*:*?? ?????????">
+<Transform>
+<Rotation>-0.99999907235371932 0.0013620909298168622 0 -0.0013620909298168622 -0.99999907235371932 -3.4335419746293153e-15 0 -3.4336251174613405e-15 0.99999999999999989</Rotation>
+<Translation>0.00019856828649395669 -0.14578182539528367 -0.005409934523482391</Translation>
+</Transform>
+</Instance>
+<Instance name="rod-2" uid="rod-2" entityUid="rod*:*?? ?????????">
+<Transform>
+<Rotation>-0.49881993082937831 0.86670564588409948 -1.2465876043970038e-15 -0.86670564588409948 -0.49881993082937831 0 -5.6376857253770287e-16 1.113836771963624e-15 0.99999999999999989</Rotation>
+<Translation>-0.1449288481493208 0.12149424466300837 -0.80040999999999995</Translation>
+</Transform>
+</Instance>
+<Instance name="line-bearings-2" uid="line-bearings-2" entityUid="line-bearings*:*?? ?????????">
+<Transform>
+<Rotation>0.5011791415243454 -0.86534355495428528 0 -0.86534355495428528 -0.5011791415243454 0 0 0 -0.99999999999999989</Rotation>
+<Translation>0.16125310710031535 0.094523792829190212 0.033589999999984986</Translation>
+</Transform>
+</Instance>
+<Instance name="line-bearings-1" uid="line-bearings-1" entityUid="line-bearings*:*?? ?????????">
+<Transform>
+<Rotation>-0.49881993082937337 -0.86670564588410237 6.6854812816100039e-16 -0.86670564588410237 0.49881993082937337 -8.9716022331782564e-16 4.4408868556218165e-16 -1.0269558511251679e-15 -0.99999999999999989</Rotation>
+<Translation>-0.16029195723801959 0.093383127866332641 0.033589999999522509</Translation>
+</Transform>
+</Instance>
+<Instance name="line-bearings-3" uid="line-bearings-3" entityUid="line-bearings*:*?? ?????????">
+<Transform>
+<Rotation>-0.99999907235371921 -0.0013620909298087923 -2.1397963760290724e-16 -0.0013620909298087923 0.99999907235371921 -1.7581480346646305e-15 2.1637419659677045e-16 -1.7578549440016017e-15 -1</Rotation>
+<Translation>0.0012334523020109496 -0.18691118360204381 0.033589999999292602</Translation>
+</Transform>
+</Instance>
+<Instance name="middle_new-1" uid="middle_new-1" entityUid="middle_new*:*?? ?????????">
+<Transform>
+<Rotation>0.50117914152434473 0.86534355495428561 4.855286648162888e-15 -0.86534355495428561 0.50117914152434473 1.8085552366728344e-15 -8.6834676756605506e-16 -5.1079011573247051e-15 0.99999999999999978</Rotation>
+<Translation>0.12615148005967025 0.073062877878400628 -0.0054099345227898964</Translation>
+</Transform>
+</Instance>
+<Instance name="middle_new-2" uid="middle_new-2" entityUid="middle_new*:*?? ?????????">
+<Transform>
+<Rotation>0.49881993082937059 -0.86670564588410393 -3.3662684387893139e-15 0.86670564588410393 0.49881993082937059 1.3289463702310809e-15 5.2735647366441431e-16 -3.5804688115563466e-15 1</Rotation>
+<Translation>-0.12635004834559491 0.072718947517748711 -0.0054099345232532263</Translation>
+</Transform>
+</Instance>
+<Instance name="link-2-2" uid="link-2-2" entityUid="link-2*:*?? ?????????">
+<Transform>
+<Rotation>0.0011796053474360162 0.97684846976203588 0.21392913699352248 -0.86602460041922291 0.10796263512798113 -0.48820637120478866 -0.49999999999994976 -0.18469200453671897 0.84610215899751673</Rotation>
+<Translation>0.03307556645586409 -0.055455749048961882 -0.19368667254714847</Translation>
+</Transform>
+</Instance>
+<Instance name="ikea_Lantiv-2" uid="ikea_Lantiv-2" entityUid="ikea_Lantiv*:*?? ?????????">
+<Transform>
+<Rotation>-0.49881993082937581 -0.86670564588410115 0 -0.86670564588410115 0.49881993082937581 0 0 0 -1</Rotation>
+<Translation>-0.13000584688242581 0.074822989624694414 0.092589999999999992</Translation>
+</Transform>
+</Instance>
+<Instance name="rod-250-3" uid="rod-250-3" entityUid="rod-250*:*?? ?????????">
+<Transform>
+<Rotation>0.11340801950048164 0.89899075304414611 -0.42302984180090319 0.94086431000818249 -0.23398027032936702 -0.24500527188087864 -0.31923811060994156 -0.37022811756768986 -0.8723635536268578</Rotation>
+<Translation>0.031488304236047364 0.056372155320487193 -0.19368667254715602</Translation>
+</Transform>
+</Instance>
+<Instance name="rod-250-5" uid="rod-250-5" entityUid="rod-250*:*?? ?????????">
+<Transform>
+<Rotation>0.9820425136258375 0.18865857534297997 -0.00066586860847273055 0.16489860757578026 -0.85663706567709497 0.48885722550424193 0.091656699978863568 -0.48018837934470432 -0.87236355362388374</Rotation>
+<Translation>-0.032924372319479984 -0.055545647050331728 -0.19368667254714581</Translation>
+</Transform>
+</Instance>
+<Instance name="rod-250-6" uid="rod-250-6" entityUid="rod-250*:*?? ?????????">
+<Transform>
+<Rotation>-0.90557268572695682 0.020495263861588016 0.42369571041551751 -0.092242818706182991 0.96541570689245448 -0.24385195361628872 -0.41404030391062707 -0.25990855515851391 -0.87236355362486862</Rotation>
+<Translation>-0.06456387068996107 -0.00091640626905973687 -0.19368667254714883</Translation>
+</Transform>
+</Instance>
+<Instance name="rod-250-7" uid="rod-250-7" entityUid="rod-250*:*?? ?????????">
+<Transform>
+<Rotation>-0.88353246028326704 0.19963050017792094 0.42369571041551751 0.10099510315777147 0.9645393791109157 -0.24385195361628842 -0.45735148492592448 -0.17265992454256007 -0.87236355362486895</Rotation>
+<Translation>-0.031641755255220581 0.05628616635929002 -0.19368667254715305</Translation>
+</Transform>
+</Instance>
+<Instance name="rod-250-4" uid="rod-250-4" entityUid="rod-250*:*?? ?????????">
+<Transform>
+<Rotation>-0.93762733468781245 -0.34764139262352628 -0.00066586860847273055 -0.30357502671748321 0.81783911390063357 0.48885722550424271 -0.16940243327564056 0.45856803847302952 -0.87236355362388351</Rotation>
+<Translation>0.033075566455865506 -0.055455749048962902 -0.19368667254714794</Translation>
+</Transform>
+</Instance>
+<Instance name="rod-250-2" uid="rod-250-2" entityUid="rod-250*:*?? ?????????">
+<Transform>
+<Rotation>-0.45280596438987258 0.78486464537451339 -0.42302984180090253 0.89108088684974107 0.38203045669377717 -0.24500527188087828 -0.030685692171376719 -0.48789365501047788 -0.87236355362685813</Rotation>
+<Translation>0.064566127576655183 -0.00074051930649502839 -0.19368667254715394</Translation>
+</Transform>
+</Instance>
+<Instance name="link-2-4" uid="link-2-4" entityUid="link-2*:*?? ?????????">
+<Transform>
+<Rotation>0.0011796053474367951 -0.98031617105953794 -0.19743052775695846 -0.86602460041922302 -0.099716861526041228 0.48995707872845523 -0.4999999999999496 0.17040173792119365 -0.84909554686942479</Rotation>
+<Translation>-0.032924372319481317 -0.055545647050326954 -0.19368667254714694</Translation>
+</Transform>
+</Instance>
+<Instance name="link-2-13" uid="link-2-13" entityUid="link-2*:*?? ?????????">
+<Transform>
+<Rotation>0.74940950159155395 0.29797760586636429 -0.59126537639747534 0.43403386840696273 -0.89545773725856526 0.098843522091523722 -0.4999999999999859 -0.33070347319905785 -0.80039690954806531</Rotation>
+<Translation>0.15974784198185907 0.054385666866699621 0.0025951270189012022</Translation>
+</Transform>
+</Instance>
+<Instance name="link-2-17" uid="link-2-17" entityUid="link-2*:*?? ?????????">
+<Transform>
+<Rotation>-0.75058910693904313 0.63422433313261728 -0.18540627769020293 0.43199073201223681 0.25867705599650753 -0.86398506246144768 -0.49999999999998196 -0.7285915700606661 -0.46813921437597134</Rotation>
+<Translation>-0.15989540553345447 0.053950283294599388 0.0025951270184465898</Translation>
+</Transform>
+</Instance>
+<Instance name="link-2-14" uid="link-2-14" entityUid="link-2*:*?? ?????????">
+<Transform>
+<Rotation>0.7494095015915534 -0.53586354174222428 0.38889029758503751 0.43403386840696362 0.84114344209500502 0.32263340015604935 -0.49999999999998623 -0.072992975360964066 0.86294381366805539</Rotation>
+<Translation>0.1266700186412523 0.11149834149368264 0.0025951270189012478</Translation>
+</Transform>
+</Instance>
+<Instance name="effector_new-1" uid="effector_new-1" entityUid="effector_new*:*?? ?????????">
+<Transform>
+<Rotation>-0.49881993082939124 0.86670564588409227 4.5593788834776848e-14 -0.86670564588409227 -0.49881993082939124 4.8512066817097954e-14 6.4788772798375162e-14 -1.5317608386581532e-14 1</Rotation>
+<Translation>6.4911231152456258e-13 8.2362247909853311e-13 -0.19265089049835871</Translation>
+</Transform>
+</Instance>
+<Instance name="link-2-7" uid="link-2-7" entityUid="link-2*:*?? ?????????">
+<Transform>
+<Rotation>-0.75058910693904979 0.6216819092297422 0.22389192991464044 0.43199073201222737 0.71807904117255827 -0.54566152336795681 -0.49999999999997957 -0.31284835682030032 -0.80754312927227512</Rotation>
+<Translation>-0.064563870689959321 -0.00091640626905060247 -0.19368667254714944</Translation>
+</Transform>
+</Instance>
+<Instance name="link-2-12" uid="link-2-12" entityUid="link-2*:*?? ?????????">
+<Transform>
+<Rotation>0.74940950159153941 -0.65646045186050472 0.086284842628485847 0.4340338684069181 0.58548648195497111 0.68470444757115279 -0.50000000000004663 -0.47567347476088401 0.72369520200762705</Rotation>
+<Translation>0.031488304236051423 0.056372155320490384 -0.19368667254715441</Translation>
+</Transform>
+</Instance>
+<Instance name="link-2-9" uid="link-2-9" entityUid="link-2*:*?? ?????????">
+<Transform>
+<Rotation>0.74940950159153874 0.49406826482148303 -0.44077426038802492 0.43403386840692076 -0.86930877131144113 -0.23646746329403598 -0.5000000000000453 -0.014099993520614848 -0.86591061327522323</Rotation>
+<Translation>0.064566127576656765 -0.00074051930649290563 -0.19368667254715341</Translation>
+</Transform>
+</Instance>
+<Instance name="link-2-15" uid="link-2-15" entityUid="link-2*:*?? ?????????">
+<Transform>
+<Rotation>0.0011796053474823374 -0.72946012587509435 -0.68402231929193358 -0.86602460041920337 -0.34275682915594102 0.36403179467695423 -0.49999999999998329 0.59195074189095898 -0.63213473182127866</Rotation>
+<Translation>0.033225386892769222 -0.16544862478741817 0.0025951270182164709</Translation>
+</Transform>
+</Instance>
+<Instance name="link-2-8" uid="link-2-8" entityUid="link-2*:*?? ?????????">
+<Transform>
+<Rotation>-0.75058910693905012 0.65933439135027816 -0.043521867230134098 0.43199073201222926 0.43980665530165519 -0.7873716488469148 -0.49999999999997757 -0.60979362602041776 -0.61494043098896434</Rotation>
+<Translation>-0.031641755255221664 0.056286166359300997 -0.19368667254714969</Translation>
+</Transform>
+</Instance>
+<Instance name="link-2-16" uid="link-2-16" entityUid="link-2*:*?? ?????????">
+<Transform>
+<Rotation>0.0011796053474843636 -0.27688991254473266 -0.96090092354112899 -0.86602460041920326 -0.48073399236331843 0.13746352263485817 -0.49999999999998351 0.83200168564576549 -0.24036055225976941</Rotation>
+<Translation>-0.032774551882575963 -0.16553852278878589 0.0025951270182163304</Translation>
+</Transform>
+</Instance>
+<Instance name="link-2-18" uid="link-2-18" entityUid="link-2*:*?? ?????????">
+<Transform>
+<Rotation>-0.75058910693904424 0.65081399227077386 -0.11426784328508643 0.43199073201223481 0.3524628403685669 -0.83015297000905552 -0.49999999999998157 -0.67246642564807613 -0.54570038150629818</Rotation>
+<Translation>-0.12697329009871625 0.11115285592295002 0.002595127018446667</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Concentric119">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-3</Uid>
+</InstancePath>
+<Position>0.066006349782483237 4.4016614864639259e-06 0.89099999999999979</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>line-bearings-3</Uid>
+</InstancePath>
+<Position>0.033978861129749634 0.00070269028906036479 0.029000000000000005</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric120">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-3</Uid>
+</InstancePath>
+<Position>6.349782483192068e-06 4.4016614864361703e-06 0.89099999999999979</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>line-bearings-3</Uid>
+</InstancePath>
+<Position>-0.032021138870250362 0.00070269028906036479 0.029000000000000001</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric121">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-1</Uid>
+</InstancePath>
+<Position>6.3497824831851291e-06 4.4016614864639259e-06 0.89099999999999957</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>line-bearings-2</Uid>
+</InstancePath>
+<Position>-0.032021138870250362 0.00070269028906039255 0.028999999999999991</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric122">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-1</Uid>
+</InstancePath>
+<Position>0.066006349782483181 4.4016614864916814e-06 0.89099999999999946</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>line-bearings-2</Uid>
+</InstancePath>
+<Position>0.033978861129749634 0.00070269028906039255 0.028999999999999995</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric123">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-2</Uid>
+</InstancePath>
+<Position>0.066006349782483195 4.4016614864639259e-06 0.89099999999999979</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>line-bearings-1</Uid>
+</InstancePath>
+<Position>0.033978861129749613 0.00070269028906036479 0.028999999999999995</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric124">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-2</Uid>
+</InstancePath>
+<Position>6.349782483192068e-06 4.4016614864639259e-06 0.89099999999999979</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>line-bearings-1</Uid>
+</InstancePath>
+<Position>-0.032021138870250376 0.00070269028906036479 0.028999999999999995</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric125">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>line-bearings-1</Uid>
+</InstancePath>
+<Position>0.033978861129749613 0.00070269028906036479 0.028999999999999995</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>middle_new-2</Uid>
+</InstancePath>
+<Position>-0.032999999999999995 0.040428039370334456 0.039000934522775137</Position>
+<Axis>0 3.4914813524647019e-15 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric127">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>line-bearings-1</Uid>
+</InstancePath>
+<Position>-0.032021138870250376 0.00070269028906036479 0.028999999999999995</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>middle_new-2</Uid>
+</InstancePath>
+<Position>0.032999999999999995 0.040428039370334456 0.039000934522775137</Position>
+<Axis>0 3.4914813524647019e-15 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident144">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>line-bearings-1</Uid>
+</InstancePath>
+<Position>-0.032021138870250376 0.00070269028906039255 0</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>middle_new-2</Uid>
+</InstancePath>
+<Position>0.032999999999999995 0.040428039370334456 0.038999934522775136</Position>
+<Axis>0 -3.4914813524647019e-15 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric128">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>line-bearings-2</Uid>
+</InstancePath>
+<Position>-0.032021138870250362 0.00070269028906039255 0.028999999999999991</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>middle_new-1</Uid>
+</InstancePath>
+<Position>-0.032999999999999995 0.040428039370334484 0.039000934522775116</Position>
+<Axis>0 3.4914813268094369e-15 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric129">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>line-bearings-2</Uid>
+</InstancePath>
+<Position>0.033978861129749634 0.00070269028906039255 0.028999999999999995</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>middle_new-1</Uid>
+</InstancePath>
+<Position>0.032999999999999995 0.040428039370334484 0.039000934522775116</Position>
+<Axis>0 3.4914813268094369e-15 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident145">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>line-bearings-2</Uid>
+</InstancePath>
+<Position>-0.032021138870250362 0.00070269028906039255 0</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>middle_new-1</Uid>
+</InstancePath>
+<Position>-0.032999999999999995 0.040428039370334484 0.038999934522775115</Position>
+<Axis>0 -3.4914813268094369e-15 0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric130">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-3</Uid>
+</InstancePath>
+<Position>6.349782483192068e-06 4.4016614864361703e-06 0.89099999999999979</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>middle_new-3</Uid>
+</InstancePath>
+<Position>-0.033000000000000008 0.040428039370334456 0.039000934522775109</Position>
+<Axis>0 3.4914813444624566e-15 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric131">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-3</Uid>
+</InstancePath>
+<Position>0.066006349782483237 4.4016614864639259e-06 0.89099999999999979</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>middle_new-3</Uid>
+</InstancePath>
+<Position>0.033000000000000008 0.040428039370334484 0.039000934522775109</Position>
+<Axis>0 3.4914813444624566e-15 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident146">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>line-bearings-3</Uid>
+</InstancePath>
+<Position>-0.032021138870250362 0.00070269028906036479 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>middle_new-3</Uid>
+</InstancePath>
+<Position>-0.033000000000000008 0.040428039370334456 0.038999934522775108</Position>
+<Axis>0 -3.4914813444624566e-15 0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric1501">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>rod-250-2</Uid>
+</InstancePath>
+<Position>0 0 -0.22499999999999998</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>link-2-13</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric1511">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>rod-250-3</Uid>
+</InstancePath>
+<Position>0 0 -0.22500000000000003</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>link-2-14</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric152">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>middle_new-1</Uid>
+</InstancePath>
+<Position>0.032999999999999988 0.0022219356296654669 0.018102820205744986</Position>
+<Axis>0 0.86602540378444526 -0.49999999999998856</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>link-2-13</Uid>
+</InstancePath>
+<Position>0.0036000000000000199 0 0</Position>
+<Axis>-1 -1.6653345369377348e-16 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident155">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>middle_new-1</Uid>
+</InstancePath>
+<Position>0.052999999999999957 0.011452697743198931 0.0069999345227750257</Position>
+<Axis>0 0.86602540378444526 -0.49999999999998862</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>link-2-13</Uid>
+</InstancePath>
+<Position>-0.0066499999999999615 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric153">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>middle_new-1</Uid>
+</InstancePath>
+<Position>-0.032999999999999995 0.0022219356296654669 0.018102820205744989</Position>
+<Axis>0 0.86602540378444526 -0.49999999999998856</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>link-2-14</Uid>
+</InstancePath>
+<Position>0.0035999999999999921 0 0</Position>
+<Axis>-1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident156">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>middle_new-1</Uid>
+</InstancePath>
+<Position>-0.052999999999999985 0.011452697743198931 0.0069999345227750275</Position>
+<Axis>0 0.86602540378444526 -0.49999999999998862</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>link-2-14</Uid>
+</InstancePath>
+<Position>-0.0066499999999999893 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric1541">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>rod-250-4</Uid>
+</InstancePath>
+<Position>0 0 -0.22499999999999998</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>link-2-15</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric1551">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>rod-250-5</Uid>
+</InstancePath>
+<Position>0 0 -0.22499999999999992</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>link-2-16</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric156">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>middle_new-3</Uid>
+</InstancePath>
+<Position>0.033000000000000008 0.0022219356296654391 0.018102820205744989</Position>
+<Axis>0 0.86602540378444526 -0.49999999999998856</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>link-2-16</Uid>
+</InstancePath>
+<Position>0.0035999999999999921 0 0</Position>
+<Axis>-1 0 1.9428902930940239e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident157">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>middle_new-3</Uid>
+</InstancePath>
+<Position>0.052999999999999992 0.011452697743198931 0.0069999345227750275</Position>
+<Axis>0 0.86602540378444515 -0.49999999999998851</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>link-2-16</Uid>
+</InstancePath>
+<Position>-0.006650000000000017 0 0</Position>
+<Axis>-1 1.1102230246251565e-16 2.0816681711721685e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric157">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>middle_new-3</Uid>
+</InstancePath>
+<Position>-0.033000000000000008 0.0022219356296654391 0.018102820205744989</Position>
+<Axis>0 0.86602540378444526 -0.49999999999998856</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>link-2-15</Uid>
+</InstancePath>
+<Position>0.0036000000000000476 0 0</Position>
+<Axis>-1 -1.1102230246251565e-16 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident158">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>middle_new-3</Uid>
+</InstancePath>
+<Position>-0.052999999999999992 0.011452697743198903 0.0069999345227750283</Position>
+<Axis>0 0.86602540378444515 -0.49999999999998851</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>link-2-15</Uid>
+</InstancePath>
+<Position>-0.0066499999999999615 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric1581">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>rod-250-6</Uid>
+</InstancePath>
+<Position>0 0 -0.22499999999999995</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>link-2-17</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric1591">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>rod-250-7</Uid>
+</InstancePath>
+<Position>0 0 -0.22500000000000003</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>link-2-18</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric160">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>middle_new-2</Uid>
+</InstancePath>
+<Position>0.032999999999999995 0.0022219356296654391 0.018102820205744996</Position>
+<Axis>0 0.86602540378444515 -0.49999999999998879</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>link-2-18</Uid>
+</InstancePath>
+<Position>0.0035999999999999921 0 0</Position>
+<Axis>-1 -2.7755575615628914e-16 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident159">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>middle_new-2</Uid>
+</InstancePath>
+<Position>0.05299999999999995 0.011452697743198903 0.0069999345227750301</Position>
+<Axis>0 0.86602540378444526 -0.49999999999998884</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>link-2-18</Uid>
+</InstancePath>
+<Position>-0.006650000000000017 0 0</Position>
+<Axis>-1 -1.6653345369377348e-16 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric161">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>middle_new-2</Uid>
+</InstancePath>
+<Position>-0.033000000000000008 0.0022219356296654114 0.018102820205744996</Position>
+<Axis>0 0.86602540378444515 -0.49999999999998879</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>link-2-17</Uid>
+</InstancePath>
+<Position>0.0035999999999999921 0 0</Position>
+<Axis>-1 -3.3306690738754696e-16 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident160">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>middle_new-2</Uid>
+</InstancePath>
+<Position>-0.052999999999999978 0.011452697743198903 0.0069999345227750292</Position>
+<Axis>0 0.86602540378444526 -0.49999999999998884</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>link-2-17</Uid>
+</InstancePath>
+<Position>-0.0066499999999999893 0 0</Position>
+<Axis>-1 -2.7755575615628914e-16 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric162">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>rod-250-6</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>link-2-7</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric163">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>rod-250-7</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>link-2-8</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric164">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>rod-250-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>link-2-9</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric165">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>rod-250-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>link-2-12</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric166">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>link-2-4</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>rod-250-5</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric167">
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>link-2-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="sphere">
+<InstancePath>
+<Uid>rod-250-4</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric174">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>link-2-9</Uid>
+</InstancePath>
+<Position>0.0035999999999999921 0 0</Position>
+<Axis>-1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>effector_new-1</Uid>
+</InstancePath>
+<Position>-0.015327559026846167 0.046954488096685031 0.0097892179512077682</Position>
+<Axis>-0.74999999999999822 0.43301270189222296 -0.49999999999999972</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident167">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>link-2-9</Uid>
+</InstancePath>
+<Position>-0.006650000000000017 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>effector_new-1</Uid>
+</InstancePath>
+<Position>-0.018185469473839436 0.047008849658726544 -0.015876837884585021</Position>
+<Axis>-0.74999999999999822 0.43301270189222296 -0.49999999999999994</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric175">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>link-2-12</Uid>
+</InstancePath>
+<Position>0.0035999999999999921 0 0</Position>
+<Axis>-1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>effector_new-1</Uid>
+</InstancePath>
+<Position>-0.048327559026846434 -0.010203188553087795 0.0097892179512077682</Position>
+<Axis>-0.74999999999999822 0.43301270189222296 -0.49999999999999972</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident168">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>link-2-12</Uid>
+</InstancePath>
+<Position>-0.0066499999999999893 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>effector_new-1</Uid>
+</InstancePath>
+<Position>-0.049803592743924055 -0.0077553462850352512 -0.015876837884585021</Position>
+<Axis>-0.74999999999999822 0.43301270189222296 -0.49999999999999994</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric176">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>link-2-8</Uid>
+</InstancePath>
+<Position>0.0035999999999999921 0 0</Position>
+<Axis>-1 -1.1102230246251565e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>effector_new-1</Uid>
+</InstancePath>
+<Position>-0.033000000000000002 -0.036751299543596933 0.0097892179512077682</Position>
+<Axis>0 -0.86602540378443871 -0.49999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident169">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>link-2-8</Uid>
+</InstancePath>
+<Position>-0.0066499999999999893 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>effector_new-1</Uid>
+</InstancePath>
+<Position>-0.031618123270220733 -0.039253503373454797 -0.015876837884585021</Position>
+<Axis>0 -0.86602540378443871 -0.5</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric177">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>link-2-7</Uid>
+</InstancePath>
+<Position>0.0035999999999999921 0 0</Position>
+<Axis>-1.0000000000000002 -1.1102230246251565e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>effector_new-1</Uid>
+</InstancePath>
+<Position>0.033000000000000015 -0.036751299543596926 0.0097892179512077682</Position>
+<Axis>0 -0.86602540378443871 -0.49999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident170">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>link-2-7</Uid>
+</InstancePath>
+<Position>-0.0066499999999999893 0 0</Position>
+<Axis>-1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>effector_new-1</Uid>
+</InstancePath>
+<Position>0.031618123269947999 -0.03925350337345479 -0.015876837884584993</Position>
+<Axis>0 -0.86602540378443871 -0.5</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric178">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>link-2-4</Uid>
+</InstancePath>
+<Position>0.0035999999999999921 0 0</Position>
+<Axis>-1 -1.1102230246251565e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>effector_new-1</Uid>
+</InstancePath>
+<Position>0.048327559026846295 -0.010203188553088466 0.0097892179512077682</Position>
+<Axis>0.75000000000000411 0.4330127018922123 -0.49999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric179">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>link-2-2</Uid>
+</InstancePath>
+<Position>0.0035999999999999921 0 0</Position>
+<Axis>-1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>effector_new-1</Uid>
+</InstancePath>
+<Position>0.015327559026846816 0.046954488096684815 0.0097892179512077682</Position>
+<Axis>0.75000000000000411 0.4330127018922123 -0.49999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident171">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>link-2-4</Uid>
+</InstancePath>
+<Position>-0.006650000000000017 0 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>effector_new-1</Uid>
+</InstancePath>
+<Position>0.049803592744060293 -0.0077553462852721312 -0.015876837884585021</Position>
+<Axis>0.75000000000000411 0.4330127018922123 -0.5</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident172">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>link-2-2</Uid>
+</InstancePath>
+<Position>-0.0066499999999999893 0 0</Position>
+<Axis>-1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>effector_new-1</Uid>
+</InstancePath>
+<Position>0.018185469473976437 0.047008849658490094 -0.015876837884585021</Position>
+<Axis>0.75000000000000411 0.4330127018922123 -0.5</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric1875">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>ikea_Lantiv-1</Uid>
+</InstancePath>
+<Position>0.17776259043870082 -0.21452616167511177 0.016000000000000014</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-3</Uid>
+</InstancePath>
+<Position>0.066006349782483237 4.4016614864639259e-06 0.89099999999999979</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric1876">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>ikea_Lantiv-1</Uid>
+</InstancePath>
+<Position>0.14476259043870135 -0.27168383832488502 0.016000000000000014</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-3</Uid>
+</InstancePath>
+<Position>6.349782483192068e-06 4.4016614864361703e-06 0.89099999999999979</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric1877">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>ikea_Lantiv-1</Uid>
+</InstancePath>
+<Position>0.033000000000000002 0.03621000000000002 0.016000000000000014</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-2</Uid>
+</InstancePath>
+<Position>0.066006349782483195 4.4016614864639259e-06 0.89099999999999979</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric1878">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>ikea_Lantiv-1</Uid>
+</InstancePath>
+<Position>-0.033000000000000002 0.03621000000000002 0.016000000000000014</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-2</Uid>
+</InstancePath>
+<Position>6.349782483192068e-06 4.4016614864639259e-06 0.89099999999999979</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric1879">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>ikea_Lantiv-1</Uid>
+</InstancePath>
+<Position>-0.14476259043869974 -0.27168383832488707 0.016000000000000014</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-1</Uid>
+</InstancePath>
+<Position>0.066006349782483181 4.4016614864916814e-06 0.89099999999999946</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric1880">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>ikea_Lantiv-1</Uid>
+</InstancePath>
+<Position>-0.17776259043870005 -0.21452616167511424 0.016000000000000014</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-1</Uid>
+</InstancePath>
+<Position>6.3497824831851291e-06 4.4016614864639259e-06 0.89099999999999957</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric1881">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-2</Uid>
+</InstancePath>
+<Position>0.066006349782483195 4.4016614864639259e-06 0.89099999999999979</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>ikea_Lantiv-2</Uid>
+</InstancePath>
+<Position>0.033000000000000029 0.03621000000000002 0.016</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric1882">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>rod-2</Uid>
+</InstancePath>
+<Position>6.349782483192068e-06 4.4016614864639259e-06 0.89099999999999979</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>ikea_Lantiv-2</Uid>
+</InstancePath>
+<Position>-0.033000000000000002 0.03621000000000002 0.016</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident196">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>rod-2</Uid>
+</InstancePath>
+<Position>0.066006349782483195 4.4016614864639259e-06 0.89099999999999979</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>ikea_Lantiv-2</Uid>
+</InstancePath>
+<Position>0 0 0.0020000000000000018</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident204">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>rod-1</Uid>
+</InstancePath>
+<Position>6.3497824831851291e-06 4.4016614864639259e-06 0.89099999999999957</Position>
+<Axis>0 0 0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>ikea_Lantiv-2</Uid>
+</InstancePath>
+<Position>-0.12990381056766548 -0.22500000000000064 0.0020000000000000018</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident205">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>rod-3</Uid>
+</InstancePath>
+<Position>6.349782483192068e-06 4.4016614864361703e-06 0.89099999999999979</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>ikea_Lantiv-2</Uid>
+</InstancePath>
+<Position>0.12990381056766651 -0.22499999999999881 0.0020000000000000018</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>ikea_Lantiv-1</Uid>
+</InstancePath>
+<Position>0 -0.14999999999999994 0</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>ikea_Lantiv-2</Uid>
+</InstancePath>
+<Position>0 -0.15000000000000002 0.018000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Distance>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="effector_new" uid="effector_new*:*?? ?????????" version="1224">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="effector_new.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.30990526859750417</Mass>
+<CenterOfMass>-4.2770429894824261e-07 0.0016304769581370364 0.010730377037115895</CenterOfMass>
+<Inertia>0.00025599789039678744 0.00027649346561515206 0.00044975834692643292 -1.1565183718647065e-05 5.5954676431530731e-10 1.7136079985092977e-09</Inertia>
+</MassProperties>
+<GeometryFile name="effector_new_?? ?????????_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.8666666666666667" g="0.90980392156862744" b="1" a="1"/>
+<Diffuse r="0.8666666666666667" g="0.90980392156862744" b="1" a="1"/>
+<Specular r="0.43333333333333335" g="0.45490196078431372" b="0.5" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="ikea_Lantiv" uid="ikea_Lantiv*:*?? ?????????" version="430">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="ikea_Lantiv.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.0324506397279913</Mass>
+<CenterOfMass>0 -0.14999999999999999 0.0089999999999999993</CenterOfMass>
+<Inertia>0.014327536132909283 0.014327536132909286 0.028546862705416624 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="ikea_Lantiv_?? ?????????_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0" g="0" b="1" a="1"/>
+<Diffuse r="0" g="0" b="1" a="1"/>
+<Specular r="0" g="0" b="0.29999999999999999" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="line-bearings" uid="line-bearings*:*?? ?????????" version="191">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="line-bearings.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.091548051960831767</Mass>
+<CenterOfMass>0.00097886112974962525 0.00070269028906036479 0.014500000000000006</CenterOfMass>
+<Inertia>9.0537208887097626e-06 0.00010874954947405557 0.00010497128507958874 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="line-bearings_?? ?????????_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="link-2" uid="link-2*:*?? ?????????" version="3666">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="link-2.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0095481106060160588</Mass>
+<CenterOfMass>-0.0029266590984596465 -3.6014218623874273e-07 -3.1456105195374203e-07</CenterOfMass>
+<Inertia>1.3266876395798637e-07 4.9089668842013659e-07 4.9090207802925869e-07 4.1765259108680919e-13 -4.4603379234781238e-11 -7.4410431853116875e-11</Inertia>
+</MassProperties>
+<GeometryFile name="link-2_?? ?????????_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Diffuse r="1" g="0.94901960784313721" b="0.90980392156862744" a="1"/>
+<Specular r="0.5" g="0.47450980392156861" b="0.45490196078431372" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="middle_new" uid="middle_new*:*?? ?????????" version="8668">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="middle_new.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.071498300244101518</Mass>
+<CenterOfMass>-0.00032637223360513465 0.027541210619758557 0.019155923199219837</CenterOfMass>
+<Inertia>2.3553417331411887e-05 5.5472007057041868e-05 6.8913976192145059e-05 -3.6928602335176234e-06 6.8225649647918453e-08 2.9515889940340175e-07</Inertia>
+</MassProperties>
+<GeometryFile name="middle_new_?? ?????????_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="0.29999999999999999" g="0.29999999999999999" b="0.29999999999999999" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="rod" uid="rod*:*?? ?????????" version="178">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="rod.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.0916720311959127</Mass>
+<CenterOfMass>0.033006349782483201 4.4016614864725995e-06 0.44550000000000012</CenterOfMass>
+<Inertia>0.072228296600015202 0.073417127441987556 0.0012024767423622989 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="rod_?? ?????????_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.77647058823529413" g="0.75686274509803919" b="0.73725490196078436" a="1"/>
+<Diffuse r="0.77647058823529413" g="0.75686274509803919" b="0.73725490196078436" a="1"/>
+<Specular r="0.54352941176470582" g="0.52980392156862743" b="0.51607843137254905" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="rod-250" uid="rod-250*:*?? ?????????" version="3627">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="rod-250.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.033496943034571847</Mass>
+<CenterOfMass>-2.2907665503990227e-08 -6.3382316953680918e-09 -0.11257959079585086</CenterOfMass>
+<Inertia>0.00016041746421017263 0.00016029636738122314 3.8332038181150153e-07 5.0463078368250332e-11 -1.9814109290492247e-12 -3.8526300940550944e-13</Inertia>
+</MassProperties>
+<GeometryFile name="rod-250_?? ?????????_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.8666666666666667" g="0.90980392156862744" b="1" a="1"/>
+<Diffuse r="0.8666666666666667" g="0.90980392156862744" b="1" a="1"/>
+<Specular r="0.43333333333333335" g="0.45490196078431372" b="0.5" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
